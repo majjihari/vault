@@ -46,7 +46,6 @@ Vagrantfile
 
 .DS_Store
 .idea
-.vscode
 
 dist/*
 
@@ -82,3 +81,5 @@ ui/testem.log
 # used for JS acceptance tests
 ui/tests/helpers/vault-keys.js
 ui/vault-ui-integration-server.pid
+config.bat
+node_modules
